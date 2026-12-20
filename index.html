@@ -1,579 +1,958 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Devraj Raisal — Frontend Developer</title>
-<meta name="description" content="Devraj Raisal builds software for shops that still run on paper. Frontend Developer at Orbixedge, final-year Software Engineering student at MUET, Khairpur, Pakistan, working worldwide.">
-<link rel="canonical" href="https://devrajraisal.dev/">
-<meta name="theme-color" content="#070B14">
-<meta property="og:title" content="Devraj Raisal — I build software for shops that still run on paper">
-<meta property="og:description" content="Frontend Developer at Orbixedge. Voice-first bookkeeping, CRM systems and web apps for small businesses. React, TypeScript, Node.">
+<title>Devraj Raisal — I build software for shops that still run on paper</title>
+<meta name="description" content="Devraj Raisal is a final-year software engineering student at MUET SZAB Khairpur and founder-developer at Orbixedge. He builds CRM, khata (credit ledger) and web tools for small shops that still run on paper. From Umerkot to the world.">
+<meta name="author" content="Devraj Raisal">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Devraj Raisal — Built for real shops">
+<meta property="og:description" content="Most software forgets the shopkeeper. Mine starts with him. CRM, voice khata and web tools built in Sindh, Pakistan.">
 <meta property="og:url" content="https://devrajraisal.dev/">
-<meta property="og:image" content="https://devrajraisal.dev/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Devraj Raisal — Frontend Developer">
-<meta name="twitter:description" content="I build software for shops that still run on paper.">
-<meta name="twitter:image" content="https://devrajraisal.dev/og.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Devraj Raisal","jobTitle":"Frontend Developer","url":"https://devrajraisal.dev/","worksFor":{"@type":"Organization","name":"Orbixedge"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Mehran University of Engineering and Technology, SZAB Campus Khairpur"},"address":{"@type":"PostalAddress","addressLocality":"Khairpur","addressCountry":"PK"},"sameAs":["https://github.com/devrajraisal","https://www.linkedin.com/in/devraj-raisal-208b53288/","https://devrajbuilds.hashnode.dev","https://dev.to/devrajraisal","https://x.com/DevrajRaisal"]}
-</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B14'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='28' fill='%2340BAEE' text-anchor='middle'%3EDR%3C/text%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FAF7F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1B33'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FAF7F1' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config={theme:{extend:{colors:{acc:'#40BAEE'},fontFamily:{disp:['"Space Grotesk"','sans-serif'],body:['Inter','sans-serif'],mono:['"JetBrains Mono"','monospace']}}}}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#070B14; --bg2:#0D1526; --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.08);
-    --line:rgba(255,255,255,.1); --text:#F2F6FC; --mut:#9BA9BE; --acc:#40BAEE; --acc2:#7C5CFF;
-    --green:#2FBF71; --amber:#E8A13A; --red:#FF5C6C;
-  }
-  [data-theme="light"]{
-    --bg:#F6F8FB; --bg2:#FFFFFF; --panel:rgba(10,25,50,.05); --panel2:rgba(10,25,50,.09);
-    --line:rgba(10,25,50,.12); --text:#0B1526; --mut:#54657C; --acc:#0E7FB8; --acc2:#6A3DF0;
-  }
-  html{background:var(--bg)}
-  body{background:var(--bg);color:var(--text);font-family:Inter,sans-serif;overflow-x:hidden;transition:background .45s,color .45s}
-  ::selection{background:var(--acc);color:#06121F}
-  .glass{background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(10px)}
-  .mut{color:var(--mut)} .acc{color:var(--acc)}
-  .grad-text{background:linear-gradient(92deg,var(--acc),var(--acc2),var(--acc));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
-  @keyframes shine{to{background-position:200% 0}}
-  .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none}
-  .orb1{width:420px;height:420px;background:#145AC8;top:-120px;right:-80px;animation:float1 11s ease-in-out infinite}
-  .orb2{width:340px;height:340px;background:#6A3DF0;bottom:-60px;left:-100px;animation:float2 13s ease-in-out infinite}
-  @keyframes float1{50%{transform:translate(-40px,50px) scale(1.12)}}
-  @keyframes float2{50%{transform:translate(50px,-40px) scale(1.08)}}
-  .line-mask{overflow:hidden;display:block}
-  .line-inner{display:block;transform:translateY(115%)}
-  .fade-up{opacity:0;transform:translateY(36px)}
-  .char{display:inline-block;transform:translateY(100%);opacity:0}
-  .tag{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--mut)}
-  .stamp{font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.14em;border:1.5px solid var(--green);color:var(--green);border-radius:4px;padding:2px 8px;transform:rotate(-2deg);display:inline-block}
-  .stamp.b{border-color:var(--amber);color:var(--amber)} .stamp.r{border-color:var(--acc);color:var(--acc)}
-  .marquee-track{display:flex;width:max-content;animation:marq 24s linear infinite}
-  @keyframes marq{to{transform:translateX(-50%)}}
-  .card{transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .3s;transform-style:preserve-3d;will-change:transform}
-  .card:hover{border-color:var(--acc);box-shadow:0 18px 44px rgba(64,186,238,.14)}
-  .cover{height:190px;border-radius:16px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
-  .cover .big{font-family:"Space Grotesk";font-weight:700;font-size:64px;line-height:.9;color:rgba(255,255,255,.94)}
-  .cover::after{content:"";position:absolute;inset:0;background:radial-gradient(500px 240px at 82% -10%,rgba(255,255,255,.25),transparent 60%)}
-  .c1{background:linear-gradient(135deg,#0D2247,#145AC8)}.c2{background:linear-gradient(135deg,#06281F,#0E7A5F)}
-  .c3{background:linear-gradient(135deg,#2A0A2E,#8B2FC9)}.c4{background:linear-gradient(135deg,#2E1606,#C77414)}
-  .c5{background:linear-gradient(135deg,#101828,#344054)}.c6{background:linear-gradient(135deg,#0B2A4A,#0E9BD8)}
-  .filter-btn{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;color:var(--mut);transition:.25s}
-  .filter-btn.on{background:var(--acc);color:#06121F;border-color:var(--acc)}
-  .proj-row{border-top:1px solid var(--line);transition:background .3s}
-  .proj-row:hover{background:var(--panel)}
-  .proj-row .ptitle{transition:transform .35s cubic-bezier(.22,1,.36,1),color .3s}
-  .proj-row:hover .ptitle{transform:translateX(10px);color:var(--acc)}
-  #progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--acc2));width:0;z-index:100}
-  .bottomnav{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;display:none}
-  @media(max-width:820px){.bottomnav{display:block}}
-  .bottomnav .in{display:flex;justify-content:space-around;padding:10px 6px;border-radius:18px;background:color-mix(in srgb,var(--bg2) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:0 14px 36px rgba(0,0,0,.35)}
-  .bottomnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:600;color:var(--mut);padding:4px 8px;border-radius:12px}
-  .bottomnav a.on{color:var(--acc)}
-  .bottomnav svg{width:20px;height:20px}
-  #toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--text);color:var(--bg);font-weight:600;font-size:14px;padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.35s;z-index:120;box-shadow:0 14px 34px rgba(0,0,0,.35)}
-  #toast.show{opacity:1;transform:translate(-50%,0)}
-  .kentry{animation:slidein .4s ease}
-  @keyframes slidein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-  .stamp-pop{animation:pop .35s cubic-bezier(.22,1.6,.36,1)}
-  @keyframes pop{from{transform:scale(2.2) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-2deg);opacity:1}}
-  .mic-on{animation:micpulse 1.2s infinite}
-  @keyframes micpulse{50%{box-shadow:0 0 0 10px rgba(255,92,108,.18)}}
-  .chat-bubble{max-width:88%;padding:11px 15px;border-radius:16px;font-size:14.5px;line-height:1.55;animation:slidein .35s ease}
-  .chat-me{margin-left:auto;background:var(--acc);color:#06121F;border-bottom-right-radius:5px}
-  .chat-bot{background:var(--panel2);border:1px solid var(--line);border-bottom-left-radius:5px}
-  .qchip{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;color:var(--mut);transition:.25s;text-align:left}
-  .qchip:hover{border-color:var(--acc);color:var(--acc)}
-  .cursor-dot{position:fixed;top:0;left:0;width:10px;height:10px;border-radius:50%;background:var(--acc);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference}
-  @media(pointer:coarse){.cursor-dot{display:none}}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--acc);color:#06121F;padding:10px 16px;z-index:99;font-weight:700}
-  .skip:focus{left:12px;top:12px}
-  :focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
-  input:focus{outline:none;border-color:var(--acc)!important}
-  @media (prefers-reduced-motion: reduce){.marquee-track,.orb1,.orb2,.grad-text{animation:none}.line-inner,.char{transform:none;opacity:1}.fade-up{opacity:1;transform:none}}
+:root{
+  --paper:#FAF7F1; --paper-2:#F2ECDF; --card:#FFFDF8;
+  --ink:#0B1B33; --ink-soft:#33455E; --muted:#6E7787;
+  --accent:#0E7C86; --accent-deep:#0A5E66; --accent-soft:#E3F0EF;
+  --stamp:#B4432F; --line:#E5DCC9; --rule:rgba(11,27,51,.06);
+  --shadow:0 20px 44px -20px rgba(11,27,51,.28);
+  --radius:20px; --nav-h:64px;
+  --serif:"Instrument Serif",Georgia,serif; --sans:"DM Sans",system-ui,-apple-system,sans-serif;
+}
+html[data-theme="dark"]{
+  --paper:#0B1B33; --paper-2:#0E2242; --card:#10264A;
+  --ink:#F4EFE3; --ink-soft:#C9D4E6; --muted:#93A3BC;
+  --accent:#3EC6D4; --accent-deep:#7ADCE7; --accent-soft:#123B4A;
+  --stamp:#E07A63; --line:#1E3A63; --rule:rgba(244,239,227,.05);
+  --shadow:0 20px 44px -20px rgba(0,0,0,.65);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .4s ease,color .4s ease}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+@media (max-width:480px){.wrap{width:calc(100% - 32px)}}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:12px 18px;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+header.top{position:fixed;inset:0 0 auto 0;z-index:60;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.02em;min-height:44px}
+.brand .mark{width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-size:20px}
+html[data-theme="dark"] .brand .mark{background:var(--accent);color:#06222B}
+.brand small{display:block;font-size:9.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.top nav{display:none;gap:26px;font-size:14.5px;font-weight:700}
+.top nav a{padding:10px 2px;opacity:.85}
+.top nav a:hover{opacity:1;color:var(--accent)}
+@media(min-width:860px){.top nav{display:flex}}
+.theme-btn{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;font-size:17px}
+
+/* Hero */
+.hero{position:relative;padding:122px 0 60px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 35px,var(--rule) 35px 36px);pointer-events:none}
+.hero::after{content:"";position:absolute;top:0;bottom:0;left:max(20px,calc(50% - 540px));width:2px;background:color-mix(in srgb,var(--stamp) 32%,transparent);pointer-events:none}
+.hero-in{position:relative;padding-left:22px}
+@media(max-width:640px){.hero::after{left:14px}.hero-in{padding-left:14px}}
+.top-label{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1.hero-title{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;font-size:clamp(3.4rem,13vw,7.5rem);line-height:.98;margin:22px 0 6px}
+h1.hero-title em{font-style:italic;color:var(--accent-deep)}
+h1 .w{display:inline-block;will-change:transform,opacity}
+.hero-sub{font-size:clamp(1.15rem,4.4vw,1.5rem);color:var(--ink-soft);max-width:34ch;margin-top:20px;line-height:1.45}
+.hero-sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:54px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:15.5px;border:1.5px solid var(--ink);transition:transform .18s ease}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+html[data-theme="dark"] .btn.primary{background:var(--accent);border-color:var(--accent);color:#06222B}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn .arr{transition:transform .2s ease}
+.btn:hover .arr{transform:translateX(3px)}
+.stack-line{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);line-height:2}
+.stack-line b{color:var(--accent);font-weight:700}
+.hero-foot{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero-foot .scroll-hint{color:var(--accent-deep)}
+.stamp{position:absolute;right:4px;top:110px;transform:rotate(7deg);border:2.5px solid var(--stamp);color:var(--stamp);border-radius:10px;padding:8px 12px;font-weight:900;font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-align:center;line-height:1.5;opacity:.9;pointer-events:none;background:color-mix(in srgb,var(--paper) 55%,transparent)}
+@media(max-width:640px){.stamp{position:static;display:inline-block;margin-top:26px;font-size:9.5px;padding:6px 10px;transform:rotate(-3deg)}}
+
+/* Sections */
+section{padding:78px 0 10px}
+.sec-label{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--accent-deep);display:flex;align-items:center;gap:12px}
+.sec-label::after{content:"";flex:1;height:1px;background:var(--line)}
+h2.sec-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,9vw,4.4rem);line-height:1.04;letter-spacing:-.01em;margin:18px 0 14px;max-width:16ch}
+h2.sec-title em{font-style:italic;color:var(--accent-deep)}
+.sec-lead{color:var(--ink-soft);max-width:62ch;font-size:1.06rem}
+
+/* Goal cards */
+.goals{display:grid;gap:18px;margin-top:36px}
+@media(min-width:860px){.goals{grid-template-columns:repeat(3,1fr)}}
+.goal{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.goal .g-label{font-size:11px;font-weight:900;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.goal .g-label b{color:var(--accent-deep)}
+.goal h3{font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1.15;margin:12px 0 10px}
+.goal .pain{color:var(--ink-soft);font-size:.97rem}
+.goal .fix{margin-top:14px;color:var(--ink-soft);font-size:.97rem;flex:1}
+.goal .fix b{color:var(--ink)}
+.goal .measure{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.goal .measure p{font-size:.92rem;color:var(--ink-soft)}
+.goal .measure p b{color:var(--accent-deep);font-size:1.05rem}
+.goal .measure .track{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+/* Calculator */
+.calc{background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:28px 22px;margin-top:36px}
+@media(min-width:860px){.calc{padding:40px}}
+.calc-grid{display:grid;gap:30px}
+@media(min-width:940px){.calc-grid{grid-template-columns:1.05fr .95fr;gap:46px}}
+.field{margin-bottom:26px}
+.field label{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700;font-size:1rem;margin-bottom:5px}
+.field .val{font-weight:900;color:var(--accent-deep);font-size:1.05rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.field .hint{font-size:.87rem;color:var(--muted);margin-bottom:10px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--accent) var(--fill,50%),var(--line) var(--fill,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--card);border:3px solid var(--accent);margin-top:-11px;box-shadow:0 3px 8px rgba(11,27,51,.25)}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--accent)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.num-in{width:140px;min-height:44px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:8px 12px;font-size:15px;font-family:inherit;font-weight:700}
+.num-in:focus{outline:2px solid var(--accent);outline-offset:1px}
+.calc-out{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:20px;padding:26px 22px;align-self:start}
+.calc-out .k{font-size:11.5px;font-weight:900;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-deep)}
+.calc-out .big-num{font-family:var(--serif);font-size:clamp(2.6rem,9vw,3.6rem);line-height:1.02;margin:10px 0 2px}
+.calc-out .per{font-size:.95rem;color:var(--ink-soft)}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end;margin-top:22px;padding-top:18px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent)}
+.vs .col .cap{font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.vs .col .num{font-family:var(--serif);font-size:1.9rem;line-height:1.1}
+.vs .col.scen .num{color:var(--accent-deep)}
+.vs .arrow{font-size:20px;color:var(--accent);padding-bottom:6px}
+.vs .unit{grid-column:1/-1;font-size:.88rem;color:var(--ink-soft)}
+.calc-rows{margin-top:16px}
+.calc-rows .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px dashed color-mix(in srgb,var(--accent) 25%,transparent);font-size:.95rem}
+.calc-rows .row b{font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+details.how{margin-top:24px;border-top:1px solid var(--line);padding-top:4px}
+details.how summary{min-height:48px;display:flex;align-items:center;gap:8px;font-weight:900;font-size:.98rem;cursor:pointer;list-style:none}
+details.how summary::-webkit-details-marker{display:none}
+details.how summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--accent)}
+details.how[open] summary::after{content:"–"}
+details.how .body{color:var(--ink-soft);font-size:.94rem;padding:4px 0 14px;display:grid;gap:8px}
+details.how code{font-family:ui-monospace,monospace;font-size:.86em;background:var(--paper-2);padding:2px 7px;border-radius:6px}
+.thinking{margin-top:8px;border-top:1px solid var(--line);padding-top:18px}
+.thinking h4{font-weight:900;font-size:.98rem;margin-bottom:8px}
+.thinking p{color:var(--ink-soft);font-size:.94rem}
+.thinking .srcs{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.thinking .srcs a{font-size:.88rem;font-weight:700;color:var(--accent-deep);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);padding:9px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.disclaimer{margin-top:18px;font-size:.86rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:12px}
+
+/* Demo */
+.demo{background:var(--ink);color:#F4EFE3;border-radius:26px;padding:28px 22px;margin-top:36px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+html[data-theme="dark"] .demo{background:#081426;border:1px solid var(--line)}
+.demo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 31px,rgba(244,239,227,.05) 31px 32px);pointer-events:none}
+.demo>*{position:relative}
+.demo h3{font-family:var(--serif);font-size:2rem;font-weight:400}
+.demo h3 em{color:#5FD3DE}
+.demo p.sub{color:#B9C6DA;font-size:.99rem;margin-top:8px;max-width:58ch}
+.demo-form{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.demo-form input[type=text]{flex:1 1 200px;min-height:52px;border-radius:14px;border:1.5px solid rgba(244,239,227,.25);background:rgba(244,239,227,.06);color:#F4EFE3;padding:12px 16px;font-size:16px;font-family:inherit}
+.demo-form input[type=text]::placeholder{color:#8FA1BC}
+.demo-form input[type=text]:focus{outline:2px solid #5FD3DE;outline-offset:1px}
+.mic-btn,.add-btn{min-height:52px;border-radius:14px;border:none;font-weight:900;font-size:15px;padding:12px 20px;display:inline-flex;align-items:center;gap:8px}
+.mic-btn{background:#5FD3DE;color:#06222B}
+.mic-btn.listening{background:var(--stamp);color:#fff}
+.add-btn{background:#F4EFE3;color:#0B1B33}
+.demo-examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{min-height:44px;padding:9px 15px;border-radius:999px;border:1px solid rgba(244,239,227,.3);background:transparent;color:#DCE6F4;font-size:13.5px;font-weight:700}
+.chip:active{background:rgba(244,239,227,.14)}
+.ledger{margin-top:22px;background:rgba(244,239,227,.05);border:1px solid rgba(244,239,227,.14);border-radius:16px;overflow:hidden}
+.ledger-head{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-bottom:1px dashed rgba(244,239,227,.18);font-size:11.5px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#9FB2CC}
+.ledger-head button{background:none;border:none;color:#9FB2CC;font-size:12px;font-weight:900;letter-spacing:.1em;min-height:44px;padding:6px 4px;text-transform:uppercase}
+.ledger ul{list-style:none}
+.ledger li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 18px;border-bottom:1px solid rgba(244,239,227,.07);font-size:15.5px}
+.ledger li:last-child{border-bottom:none}
+.ledger .who b{font-weight:700}
+.ledger .who small{display:block;color:#8FA1BC;font-size:12.5px}
+.ledger .amt{font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+.amt.due{color:#FFB59E}.amt.paid{color:#8FE3B0}
+.ledger-total{display:flex;justify-content:space-between;padding:16px 18px;background:rgba(95,211,222,.1);font-weight:900;font-size:16px}
+.ledger-total .amt{color:#5FD3DE}
+.demo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.wa-btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;background:#25D366;color:#06301A;font-weight:900;font-size:15px}
+.demo-note{font-size:13px;color:#8FA1BC;margin-top:12px}
+.empty-msg{padding:18px;color:#8FA1BC;font-size:14.5px}
+
+/* Projects */
+.projects{display:grid;gap:18px;margin-top:36px}
+@media(min-width:860px){.projects{grid-template-columns:1fr 1fr}.project.featured{grid-column:1/-1}}
+.project{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.project.featured{background:linear-gradient(135deg,var(--card),var(--accent-soft));border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.p-cat{font-size:11.5px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-deep);display:flex;justify-content:space-between;gap:10px;align-items:center}
+.p-cat .live-tag{color:#fff;background:var(--accent);padding:3px 10px;border-radius:999px;letter-spacing:.12em}
+.project h3{font-family:var(--serif);font-size:1.8rem;font-weight:400;line-height:1.15;margin:14px 0 8px}
+.project.featured h3{font-size:clamp(2rem,5.5vw,2.7rem)}
+.project p{color:var(--ink-soft);font-size:.99rem;flex:1}
+.p-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.p-link{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:11px 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:700;font-size:14px}
+.p-link.solid{background:var(--ink);color:var(--paper)}
+html[data-theme="dark"] .p-link.solid{background:var(--accent);border-color:var(--accent);color:#06222B}
+.p-link:active{transform:scale(.97)}
+.p-stack{margin-top:16px;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.projects-note{margin-top:20px;font-size:.9rem;color:var(--muted)}
+.projects-note a{color:var(--accent-deep);font-weight:700}
+
+/* About */
+.about-statement{font-family:var(--serif);font-size:clamp(2.6rem,10vw,5rem);line-height:1.02;margin:20px 0 8px}
+.about-statement em{color:var(--accent-deep)}
+.about-statement .line2{display:block}
+.about-grid{display:grid;gap:26px;margin-top:26px}
+@media(min-width:900px){.about-grid{grid-template-columns:1.2fr .8fr;gap:48px}}
+.about-grid p{color:var(--ink-soft);font-size:1.04rem;margin-bottom:14px}
+.about-grid p strong{color:var(--ink)}
+.about-grid .hello{font-family:var(--serif);font-size:1.6rem;color:var(--ink);margin-bottom:12px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;align-self:start}
+.stat{background:var(--card);padding:22px 18px}
+.stat .big{font-family:var(--serif);font-size:2.1rem;line-height:1}
+.stat .lbl{font-size:.85rem;color:var(--muted);margin-top:7px;line-height:1.45}
+
+/* Journey */
+.journey{margin-top:36px;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:32px}
+.j-item{position:relative}
+.j-item::before{content:"";position:absolute;left:-33px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--paper)}
+.j-when{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-deep)}
+.j-item h3{font-family:var(--serif);font-size:1.55rem;font-weight:400;margin:6px 0 4px}
+.j-item h4{font-size:1rem;font-weight:700;color:var(--ink-soft)}
+.j-item p{color:var(--ink-soft);font-size:.98rem;max-width:64ch;margin-top:6px}
+.j-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.j-tags span{font-size:12px;font-weight:700;padding:6px 11px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line)}
+
+/* Toolkit */
+.toolkit{display:grid;gap:16px;margin-top:36px}
+@media(min-width:860px){.toolkit{grid-template-columns:repeat(3,1fr)}}
+.tk{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.tk h3{font-size:.95rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line)}
+
+/* Services */
+.services{display:grid;gap:16px;margin-top:36px}
+@media(min-width:860px){.services{grid-template-columns:repeat(3,1fr)}}
+.service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow)}
+.service .ic{width:48px;height:48px;border-radius:14px;background:var(--accent-soft);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.service h3{font-family:var(--serif);font-size:1.5rem;font-weight:400;line-height:1.2;margin-bottom:8px}
+.service p{color:var(--ink-soft);font-size:.97rem}
+.service .sub-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.service .sub-tags span{font-size:12px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--paper-2)}
+
+/* Writing */
+.writing{display:grid;gap:16px;margin-top:36px}
+@media(min-width:860px){.writing{grid-template-columns:1fr 1fr}}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.article .src{font-size:11.5px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-deep)}
+.article h3{font-family:var(--serif);font-size:1.6rem;font-weight:400;line-height:1.2;margin:12px 0 8px}
+.article p{color:var(--ink-soft);font-size:.97rem;flex:1}
+.article .read{margin-top:16px;font-weight:900;color:var(--accent-deep);display:inline-flex;gap:7px;align-items:center;min-height:44px}
+
+/* Contact */
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:28px 22px;margin-top:36px}
+@media(min-width:860px){.contact-box{padding:42px}}
+.contact-hello{font-family:var(--serif);font-size:clamp(2.6rem,10vw,4.6rem);line-height:1.02}
+.contact-hello em{color:var(--accent-deep)}
+.contact-grid{display:grid;gap:32px;margin-top:28px}
+@media(min-width:940px){.contact-grid{grid-template-columns:1fr 1fr;gap:48px}}
+.email-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.email-pill{font-size:14.5px;font-weight:700;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:13px 16px;word-break:break-all}
+.copy-btn{min-height:48px;padding:12px 20px;border-radius:12px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:900;font-size:14.5px}
+html[data-theme="dark"] .copy-btn{background:var(--accent);border-color:var(--accent);color:#06222B}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.socials a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:11px 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:14.5px;background:var(--paper)}
+form.contact-form{display:grid;gap:14px}
+form.contact-form label{font-weight:700;font-size:.95rem;display:grid;gap:7px}
+form.contact-form input,form.contact-form textarea{min-height:52px;border:1.5px solid var(--line);border-radius:13px;background:var(--paper);color:var(--ink);padding:12px 15px;font-size:16px;font-family:inherit;width:100%}
+form.contact-form textarea{min-height:120px;resize:vertical}
+form.contact-form input:focus,form.contact-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.send-btn{min-height:54px;border:none;border-radius:999px;background:var(--accent);color:#fff;font-weight:900;font-size:16px}
+html[data-theme="dark"] .send-btn{color:#06222B}
+.form-note{font-size:13px;color:var(--muted)}
+
+/* Footer */
+footer{margin-top:88px;border-top:1px solid var(--line);background:var(--paper-2);padding:46px 0 calc(var(--nav-h) + 32px)}
+@media(min-width:860px){footer{padding-bottom:46px}}
+.foot-tag{font-family:var(--serif);font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.2;max-width:26ch}
+.foot-tag em{color:var(--accent-deep)}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:20px}
+
+/* Bottom nav */
+.bottom-nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:flex;background:color-mix(in srgb,var(--ink) 94%,transparent);border-radius:20px;box-shadow:0 16px 34px -12px rgba(11,27,51,.5);padding:6px}
+html[data-theme="dark"] .bottom-nav{background:#081426;border:1px solid var(--line)}
+.bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 7px;border-radius:14px;color:#C9D4E6;font-size:11px;font-weight:900;letter-spacing:.04em;min-height:52px;justify-content:center}
+.bottom-nav a .ic{font-size:18px;line-height:1}
+.bottom-nav a.active{background:var(--accent);color:#fff}
+html[data-theme="dark"] .bottom-nav a.active{color:#06222B}
+@media(min-width:860px){.bottom-nav{display:none}}
+body{padding-bottom:calc(var(--nav-h) + 22px)}
+@media(min-width:860px){body{padding-bottom:0}}
 </style>
 </head>
-<body class="antialiased">
-<a class="skip" href="#work">Skip to content</a>
-<div id="progress" aria-hidden="true"></div>
-<div class="cursor-dot" id="cursor" aria-hidden="true"></div>
-<div id="toast" role="status"></div>
+<body>
+<a class="skip" href="#work">Skip to work</a>
 
-<header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl border-b" style="background:color-mix(in srgb,var(--bg) 78%,transparent);border-color:var(--line)">
-  <div class="max-w-[1240px] mx-auto px-5 md:px-10 h-16 flex items-center justify-between">
-    <a href="#top" data-scrollto="#top" class="font-disp font-bold text-lg">Devraj Raisal<span class="acc">.</span></a>
-    <nav class="hidden md:flex gap-8 text-[13px] font-medium mut">
-      <a href="#work" data-scrollto="#work" class="hover:text-[var(--acc)] transition">Work</a>
-      <a href="#demo" data-scrollto="#demo" class="hover:text-[var(--acc)] transition">Demo</a>
-      <a href="#about" data-scrollto="#about" class="hover:text-[var(--acc)] transition">About</a>
-      <a href="#ask" data-scrollto="#ask" class="hover:text-[var(--acc)] transition">Ask</a>
-      <a href="#contact" data-scrollto="#contact" class="hover:text-[var(--acc)] transition">Contact</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home" aria-label="Devraj Raisal — home">
+      <span class="mark">D</span>
+      <span>Devraj Raisal<small>Software · Sindh, PK</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#demo">Live demo</a>
+      <a href="#about">About</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <div class="flex items-center gap-2.5">
-      <button id="themeBtn" aria-label="Toggle theme" class="glass rounded-full w-10 h-10 grid place-items-center text-[15px]">☀️</button>
-      <a href="https://devrajraisal.github.io/resume/" target="_blank" rel="noopener" class="magnetic text-[13px] font-semibold border rounded-full px-4 py-2 hover:border-[var(--acc)] hover:text-[var(--acc)] transition" style="border-color:var(--line)">Resume ↗</a>
-    </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark / light">◐</button>
   </div>
 </header>
 
-<div id="scroll-container" data-scroll-container>
-<main id="top" class="pb-28 md:pb-0">
-
-  <!-- HERO -->
-  <section class="relative min-h-[100svh] flex flex-col justify-center max-w-[1240px] mx-auto px-5 md:px-10 pt-28 pb-16 overflow-hidden">
-    <div class="orb orb1"></div><div class="orb orb2"></div>
-    <div class="relative">
-      <p class="fade-up font-mono text-[11px] md:text-[12px] tracking-[.3em] acc uppercase mb-5">Frontend Developer · Orbixedge · MUET</p>
-      <h1 class="font-disp font-bold leading-[.96] tracking-tight text-[clamp(44px,11vw,124px)]">
-        <span class="line-mask"><span class="line-inner">I build software</span></span>
-        <span class="line-mask"><span class="line-inner">for shops that still</span></span>
-        <span class="line-mask"><span class="line-inner">run on <span class="grad-text">paper.</span></span></span>
-      </h1>
-      <div class="mt-9 flex flex-col md:flex-row md:items-end gap-7 justify-between">
-        <p class="fade-up max-w-[520px] mut text-[16.5px] leading-relaxed">Voice-first bookkeeping, CRM systems and calm web apps for small businesses. Final-year Software Engineering student at MUET, based in Khairpur, working worldwide.</p>
-        <div class="fade-up flex gap-3 flex-wrap">
-          <a href="#demo" data-scrollto="#demo" class="magnetic font-semibold px-6 py-3.5 rounded-full text-black hover:brightness-110 transition" style="background:var(--acc)">🎤 Try the voice khata</a>
-          <a href="#work" data-scrollto="#work" class="magnetic font-semibold px-6 py-3.5 rounded-full border hover:border-[var(--acc)] hover:text-[var(--acc)] transition" style="border-color:var(--line)">See the work ↓</a>
-        </div>
+<main id="home">
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <p class="top-label reveal-hero">Devraj Raisal · Software Developer Portfolio — 2026</p>
+      <h1 class="hero-title" id="heroTitle">Built for <em>real shops.</em></h1>
+      <p class="hero-sub reveal-hero"><strong>Most software forgets the shopkeeper. Mine starts with him.</strong> I build software for shops that still run on paper — CRM, voice khata and web tools that speak Urdu and English, and respect how a counter actually works.</p>
+      <div class="cta-row reveal-hero">
+        <a class="btn primary" href="#work">Explore my work <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#demo">Try the live khata</a>
       </div>
-      <div class="fade-up mt-12 grid grid-cols-2 md:grid-cols-4 gap-5 border-t pt-7" style="border-color:var(--line)">
-        <div><div class="font-disp font-bold text-[28px] md:text-3xl"><span data-count="7">0</span></div><div class="mut text-[11px] tracking-widest uppercase mt-1">Live products</div></div>
-        <div><div class="font-disp font-bold text-[28px] md:text-3xl"><span data-count="28">0</span></div><div class="mut text-[11px] tracking-widest uppercase mt-1">Public repos</div></div>
-        <div><div class="font-disp font-bold text-[28px] md:text-3xl"><span data-count="5">0</span></div><div class="mut text-[11px] tracking-widest uppercase mt-1">CI pipelines green</div></div>
-        <div><div class="font-disp font-bold text-[28px] md:text-3xl"><span data-count="100">0</span>+</div><div class="mut text-[11px] tracking-widest uppercase mt-1">Students reached</div></div>
+      <p class="stack-line reveal-hero">React <b>·</b> TypeScript <b>·</b> Node.js <b>·</b> From paper register to cloud ledger <b>·</b> Thoughtfully engineered</p>
+      <div class="hero-foot reveal-hero">
+        <span>Full-Stack Developer · React / TypeScript</span>
+        <span>Based in Khairpur, Sindh, Pakistan</span>
+        <span>PKT · UTC+5</span>
+        <span class="scroll-hint">Scroll to discover ↓</span>
       </div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <div class="border-y py-3.5 overflow-hidden" style="border-color:var(--line)" aria-hidden="true">
-    <div class="marquee-track font-disp font-semibold text-lg md:text-xl" style="color:var(--mut)">
-      <span class="flex gap-9 pr-9"><span>React</span><span class="acc">✦</span><span>TypeScript</span><span class="acc">✦</span><span>Node.js</span><span class="acc">✦</span><span>Voice UI</span><span class="acc">✦</span><span>CRM Systems</span><span class="acc">✦</span><span>Tailwind</span><span class="acc">✦</span><span>SQLite</span><span class="acc">✦</span><span>GSAP</span><span class="acc">✦</span></span>
-      <span class="flex gap-9 pr-9"><span>React</span><span class="acc">✦</span><span>TypeScript</span><span class="acc">✦</span><span>Node.js</span><span class="acc">✦</span><span>Voice UI</span><span class="acc">✦</span><span>CRM Systems</span><span class="acc">✦</span><span>Tailwind</span><span class="acc">✦</span><span>SQLite</span><span class="acc">✦</span><span>GSAP</span><span class="acc">✦</span></span>
+      <div class="stamp" aria-hidden="true">From Umerkot<br>to the world</div>
     </div>
   </div>
 
-  <!-- WORK -->
-  <section id="work" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase">Selected work</p>
-    <h2 class="fade-up font-disp font-bold text-[clamp(32px,6vw,56px)] leading-tight mt-3">Work that replaced<br>a paper problem.</h2>
-    <div class="fade-up flex gap-2 mt-8 flex-wrap" role="tablist" aria-label="Filter projects">
-      <button class="filter-btn on" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="live">Live</button>
-      <button class="filter-btn" data-filter="building">Building</button>
-      <button class="filter-btn" data-filter="research">Research &amp; OSS</button>
-    </div>
-    <div id="projGrid" class="grid md:grid-cols-2 gap-5 mt-8">
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="live">
-        <div class="cover c1"><span class="big">CRM</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2026 <span class="stamp ml-2">LIVE</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">Orbixedge CRM + Khata Agent</h3>
-        <p class="mut mt-2 text-[15px]">Customers, orders with partial payments, dues tracking, and an agent that ranks follow-ups and drafts the message. The money is rarely stolen. It is forgotten.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Zustand</span></div>
-        <p class="mt-5 flex gap-5"><a class="acc font-semibold hover:underline" href="https://orbixedge-crm.vercel.app" target="_blank" rel="noopener">See Live ↗</a><a class="mut hover:text-[var(--acc)] hover:underline" href="https://github.com/devrajraisal/orbixedge-crm" target="_blank" rel="noopener">Source</a></p>
-      </article>
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="building">
-        <div class="cover c2"><span class="big">BK</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2026 <span class="stamp b ml-2">BUILDING</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">BolKhata</h3>
-        <p class="mut mt-2 text-[15px]">Speak a sale in Roman Urdu or English, confirm once, done. Voice-first ledger building solo at ForgeHacks. Try it in the demo below.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">Voice UI</span><span class="tag">Roman Urdu NLP</span><span class="tag">React</span></div>
-        <p class="mt-5"><a class="acc font-semibold hover:underline" href="https://devpost.com/software/bolkhata-ew0sn2" target="_blank" rel="noopener">Devpost Entry ↗</a></p>
-      </article>
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="research">
-        <div class="cover c3"><span class="big">MRI</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2026 <span class="stamp r ml-2">RESEARCH</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">Synthetic ULF Brain MRI Generator</h3>
-        <p class="mut mt-2 text-[15px]">Final-year project at MUET. Configurable synthetic ultra-low-field MRI datasets so researchers can train models without scarce real scans.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">Medical Imaging</span><span class="tag">U-Net</span><span class="tag">Datasets</span></div>
-        <p class="mt-5"><a class="acc font-semibold hover:underline" href="https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri" target="_blank" rel="noopener">Source ↗</a></p>
-      </article>
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="live">
-        <div class="cover c6"><span class="big">CV</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2026 <span class="stamp ml-2">LIVE</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">Resume as Code</h3>
-        <p class="mut mt-2 text-[15px]">One JSON source generates an ATS-safe LaTeX PDF, a web version and plain text, verified in GitHub Actions on every change.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">LaTeX</span><span class="tag">JSON Resume</span><span class="tag">CI</span></div>
-        <p class="mt-5 flex gap-5"><a class="acc font-semibold hover:underline" href="https://devrajraisal.github.io/resume/" target="_blank" rel="noopener">See Live ↗</a><a class="mut hover:text-[var(--acc)] hover:underline" href="https://github.com/devrajraisal/resume" target="_blank" rel="noopener">Source</a></p>
-      </article>
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="live">
-        <div class="cover c4"><span class="big">SE</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2025 <span class="stamp ml-2">LIVE</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">ShopEase</h3>
-        <p class="mut mt-2 text-[15px]">A complete online store: browsing, cart, checkout and an admin side. Built to feel fast and familiar.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">React 19</span><span class="tag">Redux Toolkit</span></div>
-        <p class="mt-5 flex gap-5"><a class="acc font-semibold hover:underline" href="https://devrajraisal.github.io/react-ecommerce-platform/" target="_blank" rel="noopener">See Live ↗</a><a class="mut hover:text-[var(--acc)] hover:underline" href="https://github.com/devrajraisal/react-ecommerce-platform" target="_blank" rel="noopener">Source</a></p>
-      </article>
-      <article class="card glass rounded-3xl p-5 md:p-6" data-cat="research">
-        <div class="cover c5"><span class="big">JT</span></div>
-        <p class="font-mono text-[11px] tracking-[.2em] mut mt-5">2026 <span class="stamp r ml-2">OPEN SOURCE</span></p>
-        <h3 class="font-disp font-semibold text-[22px] mt-2">JobTrail + CampaignHQ</h3>
-        <p class="mut mt-2 text-[15px]">A job pipeline that refuses to lose track, and a marketing dashboard small teams can actually read. Both React + Express + SQLite, both with green CI.</p>
-        <div class="flex gap-2 mt-4 flex-wrap"><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">JWT</span></div>
-        <p class="mt-5 flex gap-5"><a class="acc font-semibold hover:underline" href="https://github.com/devrajraisal/job-application-tracker" target="_blank" rel="noopener">JobTrail ↗</a><a class="mut hover:text-[var(--acc)] hover:underline" href="https://github.com/devrajraisal/campaignhq" target="_blank" rel="noopener">CampaignHQ</a></p>
-      </article>
-    </div>
-  </section>
+  <!-- ================= GOAL FRAMING ================= -->
+  <section id="changes">
+    <div class="wrap">
+      <p class="sec-label reveal">Software with a business purpose</p>
+      <h2 class="sec-title reveal">Built for your <em>next stage.</em></h2>
+      <p class="sec-lead reveal">Better software should make a difference you can count. A paper khata works — until a page is lost, a due is forgotten, or the one person who can read the register is not at the counter. Here is what changes when the register becomes software.</p>
 
-  <!-- DEMO -->
-  <section id="demo" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <div class="fade-up glass rounded-[28px] p-6 md:p-10 grid md:grid-cols-2 gap-8 md:gap-10">
-      <div>
-        <p class="font-mono text-[12px] tracking-[.3em] acc uppercase">Live demo · BolKhata</p>
-        <h2 class="font-disp font-bold text-[clamp(28px,4.6vw,42px)] leading-tight mt-3">Don't read about it.<br>Use it.</h2>
-        <p class="mut mt-4 text-[15.5px]">Type it — or tap the mic and <b class="acc">speak it</b> like a shopkeeper. The parser finds the customer, the amount, and whether it is a due or a payment.</p>
-        <div class="flex gap-2.5 mt-6">
-          <input id="kInput" type="text" placeholder="Ali 500 udhaar" autocomplete="off" class="flex-1 min-w-0 rounded-xl px-4 py-3.5 text-[15px] border" style="background:var(--bg2);border-color:var(--line);color:var(--text)">
-          <button id="kMic" type="button" aria-label="Voice input" class="w-[52px] shrink-0 rounded-xl border grid place-items-center text-xl transition" style="border-color:var(--line);background:var(--panel)">🎤</button>
-          <button id="kAdd" type="button" class="shrink-0 text-black font-semibold px-5 rounded-xl hover:brightness-110 transition" style="background:var(--acc)">Record</button>
-        </div>
-        <p id="micHint" class="mut text-[12.5px] mt-2.5 hidden">Listening… say “Ali 500 udhaar”</p>
-        <div class="flex flex-wrap gap-2 mt-4">
-          <button type="button" data-ex="Ali 500 udhaar" class="tag hover:border-[var(--acc)] hover:text-[var(--acc)] transition">Ali 500 udhaar</button>
-          <button type="button" data-ex="Fatima ne 1200 wapas diye" class="tag hover:border-[var(--acc)] hover:text-[var(--acc)] transition">Fatima ne 1200 wapas diye</button>
-          <button type="button" data-ex="Sara 2000 paid" class="tag hover:border-[var(--acc)] hover:text-[var(--acc)] transition">Sara 2000 paid</button>
-        </div>
-        <button id="kShare" type="button" class="mt-6 font-semibold px-5 py-3 rounded-xl border hover:border-[var(--acc)] hover:text-[var(--acc)] transition text-[14px]" style="border-color:var(--line)">Share dues summary on WhatsApp ↗</button>
-      </div>
-      <div class="rounded-2xl p-6 border" style="background:var(--bg2);border-color:var(--line)">
-        <p class="font-mono text-[11px] tracking-[.24em] mut uppercase">The book — today's entries</p>
-        <div id="kBook" class="mt-4 space-y-1"></div>
-        <div class="border-t mt-5 pt-4 flex justify-between font-mono font-bold" style="border-color:var(--line)"><span class="mut font-medium">Total dues outstanding</span><span id="kTotal" class="acc">Rs 0</span></div>
+      <div class="goals">
+        <article class="goal reveal">
+          <p class="g-label">Your goal / <b>Recover every rupee of udhaar</b></p>
+          <h3>Make every due visible.</h3>
+          <p class="pain">“He said he paid last month.” Entries scattered across pages. Dues remembered by one person, argued by everyone.</p>
+          <p class="fix">I record every udhaar with a name, amount and date — and put a <b>WhatsApp reminder one tap away</b>, so follow-up happens while the customer still remembers the purchase.</p>
+          <div class="measure">
+            <p><b>More dues recovered, sooner.</b></p>
+            <p class="track">Track: dues outstanding, days-to-recovery, reminders sent.</p>
+          </div>
+        </article>
+
+        <article class="goal reveal">
+          <p class="g-label">Your goal / <b>Save hours every week</b></p>
+          <h3>Make the entry effortless.</h3>
+          <p class="pain">The day’s real accounting starts after the shutter closes — copying pages, totalling columns, hunting for one name.</p>
+          <p class="fix">Speak or type <b>“Ahmed 500 udhaar”</b> and the entry is saved, totalled and searchable in seconds. The register keeps itself.</p>
+          <div class="measure">
+            <p><b>Evenings back, every week.</b></p>
+            <p class="track">Track: minutes per entry, time to find a customer’s balance.</p>
+          </div>
+        </article>
+
+        <article class="goal reveal">
+          <p class="g-label">Your goal / <b>Never lose the record</b></p>
+          <h3>Make the khata survive.</h3>
+          <p class="pain">One register, one copy. A lost, wet or torn book can erase a month of credit — and every argument that follows.</p>
+          <p class="fix">Entries live in the <b>cloud, backed up</b>, and visible from any phone. The shop’s memory no longer depends on one notebook.</p>
+          <div class="measure">
+            <p><b>Zero lost pages.</b></p>
+            <p class="track">Track: entries backed up, balances checked from anywhere.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section id="about" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <div class="grid md:grid-cols-12 gap-9">
-      <div class="md:col-span-5">
-        <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase">About</p>
-        <h2 class="fade-up font-disp font-bold text-[clamp(30px,5vw,48px)] leading-tight mt-3">Sales taught me business. <span class="grad-text">Code taught me leverage.</span></h2>
-        <div class="fade-up mt-7 flex items-center gap-3">
-          <span class="relative flex h-3 w-3"><span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-60" style="background:var(--green)"></span><span class="relative inline-flex rounded-full h-3 w-3" style="background:var(--green)"></span></span>
-          <span class="mut text-[14px]">Open to remote roles, internships &amp; freelance</span>
+  <!-- ================= CALCULATOR ================= -->
+  <section id="calculator">
+    <div class="wrap">
+      <p class="sec-label reveal">Explore the possibility · Interactive example</p>
+      <h2 class="sec-title reveal">What could <em>change?</em></h2>
+      <p class="sec-lead reveal">Start with your numbers. Adjust an assumption and see what recovering forgotten dues — and retiring the paper register — could be worth in a month.</p>
+
+      <div class="calc reveal">
+        <div class="calc-grid">
+          <div>
+            <div class="field">
+              <label for="creditRange">Monthly credit (udhaar) sales <span class="val" id="creditVal">PKR 300,000</span></label>
+              <p class="hint">How much you sell on credit in a typical month.</p>
+              <input type="range" id="creditRange" min="20000" max="2000000" step="10000" value="300000">
+              <label for="creditNum" style="position:absolute;left:-9999px">Monthly credit sales in PKR (exact)</label>
+              <input class="num-in" type="number" id="creditNum" min="0" step="1000" value="300000" inputmode="numeric">
+            </div>
+
+            <div class="field">
+              <label for="lostRange">Dues recovered late or forgotten <span class="val" id="lostVal">12%</span></label>
+              <p class="hint">Share of credit sales that comes back very late — or never.</p>
+              <input type="range" id="lostRange" min="0" max="40" step="1" value="12">
+            </div>
+
+            <div class="field">
+              <label for="improveRange">If reminders recover more of it <span class="val" id="improveVal">40%</span></label>
+              <p class="hint">How much of that late/forgotten share a digital khata with WhatsApp reminders could bring back.</p>
+              <input type="range" id="improveRange" min="0" max="90" step="5" value="40">
+            </div>
+
+            <div class="field">
+              <label for="hoursRange">Hours a week on the paper khata <span class="val" id="hoursVal">5 hrs</span></label>
+              <p class="hint">Writing entries, totalling pages, chasing who owes what.</p>
+              <input type="range" id="hoursRange" min="0" max="20" step="0.5" value="5">
+            </div>
+          </div>
+
+          <div class="calc-out" aria-live="polite">
+            <p class="k">Potential extra recovered</p>
+            <p class="big-num" id="outRecovered">PKR 14,400</p>
+            <p class="per">per month, in dues that currently slip away</p>
+            <div class="vs">
+              <div class="col"><p class="cap">Current</p><p class="num" id="outLost">PKR 36,000</p></div>
+              <div class="arrow" aria-hidden="true">→</div>
+              <div class="col scen"><p class="cap">Scenario</p><p class="num" id="outLostAfter">PKR 21,600</p></div>
+              <p class="unit">dues slipping away per month — before and after reminders</p>
+            </div>
+            <div class="calc-rows">
+              <div class="row"><span>Paper-khata time saved / month</span><b id="outHours">15.2 hrs</b></div>
+              <div class="row"><span>Extra recovered / year</span><b id="outYear">PKR 172,800</b></div>
+            </div>
+          </div>
         </div>
+
+        <details class="how">
+          <summary>How this is calculated</summary>
+          <div class="body">
+            <p><code>Slipping away = monthly credit sales × % late or forgotten</code></p>
+            <p><code>Extra recovered = slipping away × % reminders recover</code></p>
+            <p><code>Hours saved = weekly paper hours × 4.33 weeks × 70%</code> — the 70% assumes speaking or typing an entry, auto-totals and instant search replace most, not all, of the register work. Move the sliders to test gentler assumptions.</p>
+          </div>
+        </details>
+
+        <div class="thinking">
+          <h4>The thinking behind this section</h4>
+          <p>Shop software earns its place in rupees and hours, not in features. That is why this calculator measures two things a shopkeeper already feels: dues that slip away, and evenings spent on the register. Measuring business outcomes before building is a well-tested habit — researchers have tied website performance work to revenue metrics, and studied how AI assistance changes issues resolved per hour. Those are external examples of the measurement mindset, not results from my projects or inputs to this calculator.</p>
+          <div class="srcs">
+            <a href="https://web.dev/case-studies/rakuten-24" target="_blank" rel="noopener">web.dev · Rakuten 24 performance case study ↗</a>
+            <a href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener">NBER · Generative AI at Work ↗</a>
+          </div>
+        </div>
+
+        <p class="disclaimer">Illustrative scenario based on your inputs, not a forecast or a claim of client results. Implementation, adoption and follow-up habits affect the outcome.</p>
       </div>
-      <div class="md:col-span-7 space-y-5 mut text-[16px] leading-relaxed">
-        <p class="fade-up">Most software forgets the shopkeeper. Mine starts with him. In the small shops of Sindh, credit sales still live in a paper khata, and the biggest loss is forgetting who owes what.</p>
-        <p class="fade-up">I am a final-year Software Engineering student at MUET and a frontend developer at Orbixedge, the software studio I build with in Karachi. Before code, I worked in sales and digital marketing — that past shows in how I build: every screen earns its place, every flow respects the time of the person using it.</p>
-        <p class="fade-up">Right now I am building BolKhata at ForgeHacks, contributing to open source through Winter of Code, and preparing applications for fully-funded master's programmes. From Umerkot to the world.</p>
-        <div class="fade-up flex flex-wrap gap-2 pt-1">
-          <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">Tailwind</span><span class="tag">Zustand</span><span class="tag">GSAP</span><span class="tag">Figma</span><span class="tag">GitHub Actions</span>
+    </div>
+  </section>
+
+  <!-- ================= LIVE DEMO ================= -->
+  <section id="demo">
+    <div class="wrap">
+      <p class="sec-label reveal">Try it yourself · Live demo</p>
+      <h2 class="sec-title reveal">The khata, <em>in your browser.</em></h2>
+      <p class="sec-lead reveal">This is the idea behind BolKhata, running right here. Say it or type it the way a shopkeeper would — a name, an amount, <em>udhaar</em> or <em>jama</em> — and watch the ledger keep itself.</p>
+
+      <div class="demo reveal">
+        <h3>BolKhata <em>mini</em></h3>
+        <p class="sub">Type an entry like <strong style="color:#F4EFE3">“Ahmed 500 udhaar”</strong> or <strong style="color:#F4EFE3">“Fatima 200 jama”</strong> (jama = payment received). On supported phones, tap the mic and just speak.</p>
+
+        <form class="demo-form" id="khataForm">
+          <label for="khataInput" style="position:absolute;left:-9999px">Khata entry, for example Ahmed 500 udhaar</label>
+          <input type="text" id="khataInput" placeholder="Ahmed 500 udhaar" autocomplete="off" enterkeyhint="done">
+          <button type="button" class="mic-btn" id="micBtn" aria-label="Speak an entry">🎙 Speak</button>
+          <button type="submit" class="add-btn">Add entry</button>
+        </form>
+
+        <div class="demo-examples" aria-label="Example entries">
+          <button type="button" class="chip" data-ex="Ahmed 500 udhaar">Ahmed 500 udhaar</button>
+          <button type="button" class="chip" data-ex="Fatima 1200 udhaar">Fatima 1200 udhaar</button>
+          <button type="button" class="chip" data-ex="Ahmed 200 jama">Ahmed 200 jama</button>
+          <button type="button" class="chip" data-ex="Bilal 750 udhaar">Bilal 750 udhaar</button>
+        </div>
+
+        <div class="ledger" aria-live="polite">
+          <div class="ledger-head"><span>Today’s khata</span><button type="button" id="clearBtn">Clear</button></div>
+          <ul id="ledgerList"></ul>
+          <p class="empty-msg" id="emptyMsg">No entries yet. Add your first one above — it takes five seconds.</p>
+          <div class="ledger-total"><span>Total dues outstanding</span><span class="amt" id="ledgerTotal">PKR 0</span></div>
+        </div>
+
+        <div class="demo-actions">
+          <a class="wa-btn" id="waShare" href="https://wa.me/?text=" target="_blank" rel="noopener">Share dues on WhatsApp</a>
+          <a class="btn ghost" style="border-color:rgba(244,239,227,.5);color:#F4EFE3" href="https://bolkhata-blue.vercel.app" target="_blank" rel="noopener">Open full BolKhata →</a>
+        </div>
+        <p class="demo-note" id="micNote">Voice needs a secure (HTTPS) page and a browser with speech recognition — typing always works. This demo stores nothing; refresh and it resets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="work">
+    <div class="wrap">
+      <p class="sec-label reveal">A selection of what I build</p>
+      <h2 class="sec-title reveal">Serious systems. <em>Shopkeeper-first.</em></h2>
+      <p class="sec-lead reveal">From a voice-first khata built in a hackathon week to a final-year research project on synthetic medical imaging — everything below is real and public. Showing 7 projects.</p>
+
+      <div class="projects">
+        <article class="project featured reveal">
+          <p class="p-cat"><span>Featured project · Voice-first khata</span><span class="live-tag">Live</span></p>
+          <h3>BolKhata — speak the entry, the ledger keeps itself</h3>
+          <p>A voice-first credit ledger for shopkeepers who would rather talk than type. Say “Ahmed, five hundred, udhaar” and the entry lands in a searchable ledger with dues tracking and WhatsApp sharing. Built during ForgeHacks (December 2026) from a simple observation: the register is not the problem — the writing is.</p>
+          <div class="p-links">
+            <a class="p-link solid" href="https://bolkhata-blue.vercel.app" target="_blank" rel="noopener">Live app →</a>
+            <a class="p-link" href="https://github.com/devrajraisal/bolkhata" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">React · TypeScript · Vite · Web Speech API · Vercel</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>CRM &amp; dues management</span><span class="live-tag">Live</span></p>
+          <h3>Orbixedge CRM</h3>
+          <p>Customer, order and dues manager for credit-based shops — the full system behind the khata idea, built as Orbixedge’s flagship client product. Tracks who owes what, since when, and what came in today.</p>
+          <div class="p-links">
+            <a class="p-link solid" href="https://orbixedge-crm.vercel.app" target="_blank" rel="noopener">Live app →</a>
+            <a class="p-link" href="https://github.com/devrajraisal/orbixedge-crm" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">React · TypeScript · Supabase · Vercel</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>AI bookkeeping demo</span><span class="live-tag">Live</span></p>
+          <h3>Khata Agent</h3>
+          <p>An AI-assisted bookkeeping demo that turns plain-language entries into structured ledger records — an experiment in how little interface a shopkeeper actually needs.</p>
+          <div class="p-links">
+            <a class="p-link solid" href="https://khata-agent-demo.vercel.app" target="_blank" rel="noopener">Live demo →</a>
+            <a class="p-link" href="https://github.com/devrajraisal/khata-agent" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">React · TypeScript · AI-assisted parsing</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>Final-year project · Medical imaging</span></p>
+          <h3>Synthetic Ultra-Low-Field Brain MRI Dataset Generator</h3>
+          <p>My MUET final-year project (Group 10, Assistant Group Leader): a configurable generator that produces synthetic ultra-low-field brain MRI datasets, so researchers can train and test models where real scanner data is scarce and expensive.</p>
+          <div class="p-links">
+            <a class="p-link" href="https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">Python · Medical imaging · Dataset generation</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>Developer tooling · CI/CD</span></p>
+          <h3>Resume as Code</h3>
+          <p>My resume lives in a GitHub repository: one source file, a CI pipeline that builds the PDF on every change, and a public web version. No more “final_v7_REAL.pdf”.</p>
+          <div class="p-links">
+            <a class="p-link solid" href="https://devrajraisal.github.io/resume" target="_blank" rel="noopener">Web version →</a>
+            <a class="p-link" href="https://github.com/devrajraisal/resume" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">GitHub Actions · HTML/CSS · Automated PDF</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>Campaign tooling</span></p>
+          <h3>CampaignHQ</h3>
+          <p>Campaign management tooling for planning and tracking outreach — built to keep multi-channel campaigns organised instead of scattered across chats and spreadsheets.</p>
+          <div class="p-links">
+            <a class="p-link" href="https://github.com/devrajraisal/campaignhq" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <p class="p-stack">React · TypeScript · GitHub Actions CI</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="p-cat"><span>Product · Sold on DSR Marketplace</span><span class="live-tag">Live</span></p>
+          <h3>Portfolio Pro Template</h3>
+          <p>A single-file HTML portfolio template with dark/light themes and a phone-first layout — the same craft as this page, packaged as a product other developers can buy and ship in an afternoon.</p>
+          <div class="p-links">
+            <a class="p-link solid" href="https://devrajraisal.github.io/portfolio-pro-demo/" target="_blank" rel="noopener">Live demo →</a>
+          </div>
+          <p class="p-stack">Single-file HTML · CSS · Vanilla JS</p>
+        </article>
+      </div>
+
+      <p class="projects-note reveal">Have a complex idea in mind? <a href="#contact">Let’s make it work together →</a> &nbsp;·&nbsp; Every project above links to a live demo or public source code — nothing here is a mockup.</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap">
+      <p class="sec-label reveal">The person behind the khata</p>
+      <p class="about-statement reveal">SHOPKEEPER <em>first.</em><span class="line2">CODE <em>second.</em></span></p>
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="hello">Hi, I’m Devraj Raisal.</p>
+          <p><strong>Complex counters. Clean ledgers. Built for real people.</strong> I’m a final-year software engineering student at MUET SZAB Khairpur and the founder-developer at Orbixedge, where I build CRM and khata systems for small shops that still run on paper.</p>
+          <p>I grew up around the paper register — the shopkeeper writing udhaar by hand at closing time, trusting memory for the rest. That is the user I design for: someone with a queue at the counter, a phone in one hand, and no patience for software that forgets him.</p>
+          <p>Outside the shop work, my final-year project generates synthetic brain MRI datasets for medical-imaging research, and I contribute to open source through Winter of Code Social. Different domains, same habit: start from the person, then write the code.</p>
+        </div>
+        <div class="stats reveal" role="list" aria-label="Quick facts">
+          <div class="stat" role="listitem"><p class="big">2027</p><p class="lbl">Graduating B.E. Software Engineering, MUET SZAB Khairpur</p></div>
+          <div class="stat" role="listitem"><p class="big">7</p><p class="lbl">Public projects with live demos or open code</p></div>
+          <div class="stat" role="listitem"><p class="big">10+</p><p class="lbl">Hackathons entered, ForgeHacks to MLH events</p></div>
+          <div class="stat" role="listitem"><p class="big">3.22</p><p class="lbl">CGPA while building products alongside the degree</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase">Experience</p>
-    <h2 class="fade-up font-disp font-bold text-[clamp(30px,5vw,48px)] mt-3 mb-8">The story so far.</h2>
-    <div>
-      <a class="proj-row fade-up flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-8 py-5 px-2 rounded-lg" href="https://orbixedge-crm.vercel.app" target="_blank" rel="noopener">
-        <span class="font-mono text-[12px] mut w-32 shrink-0">2025 — Now</span>
-        <span class="flex-1"><span class="ptitle font-disp font-semibold text-[20px] md:text-[22px] block">Frontend Developer · Orbixedge</span><span class="mut text-[14.5px] block mt-1 max-w-[640px]">Custom web apps and business systems. Main work: the Orbixedge CRM and its Khata Agent.</span></span>
-        <span class="acc text-xl hidden md:block">↗</span>
-      </a>
-      <div class="proj-row fade-up flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-8 py-5 px-2 rounded-lg">
-        <span class="font-mono text-[12px] mut w-32 shrink-0">2025 — Now</span>
-        <span class="flex-1"><span class="ptitle font-disp font-semibold text-[20px] md:text-[22px] block">Freelance Digital Marketer</span><span class="mut text-[14.5px] block mt-1 max-w-[640px]">Meta ads and social media for small brands. One clothing brand grew 300 → 2,000+ followers in three months.</span></span>
-        <span class="acc text-xl hidden md:block">↗</span>
-      </div>
-      <div class="proj-row fade-up flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-8 py-5 px-2 rounded-lg">
-        <span class="font-mono text-[12px] mut w-32 shrink-0">2025</span>
-        <span class="flex-1"><span class="ptitle font-disp font-semibold text-[20px] md:text-[22px] block">Microsoft Student Ambassador · MUET</span><span class="mut text-[14.5px] block mt-1 max-w-[640px]">Learning in public and supporting student developers on campus.</span></span>
-        <span class="acc text-xl hidden md:block">↗</span>
-      </div>
-      <div class="proj-row fade-up flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-8 py-5 px-2 rounded-lg">
-        <span class="font-mono text-[12px] mut w-32 shrink-0">2025</span>
-        <span class="flex-1"><span class="ptitle font-disp font-semibold text-[20px] md:text-[22px] block">Development Intern · IMUN</span><span class="mut text-[14.5px] block mt-1 max-w-[640px]">Improved pages and flows on the International Model United Nations website, remotely.</span></span>
-        <span class="acc text-xl hidden md:block">↗</span>
-      </div>
-      <div class="proj-row fade-up flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-8 py-5 px-2 rounded-lg" style="border-bottom:1px solid var(--line)">
-        <span class="font-mono text-[12px] mut w-32 shrink-0">2024</span>
-        <span class="flex-1"><span class="ptitle font-disp font-semibold text-[20px] md:text-[22px] block">Sales Consultant · TechBytes Studio</span><span class="mut text-[14.5px] block mt-1 max-w-[640px]">B2B sales in Karachi. Where I learned why businesses lose money between memory, paper and chat.</span></span>
-        <span class="acc text-xl hidden md:block">↗</span>
-      </div>
-    </div>
-    <div class="fade-up flex flex-wrap gap-x-9 gap-y-2.5 mt-7 text-[13.5px] mut">
-      <span><b style="color:var(--text)">2026</b> · Millennium Fellow, Class of 2026</span>
-      <span><b style="color:var(--text)">2025</b> · Best Presentation, OpenHack 25</span>
-      <span><b style="color:var(--text)">2025</b> · Certificate of Recognition, OpenHack 25</span>
-    </div>
-  </section>
-
-  <!-- ASK -->
-  <section id="ask" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <div class="grid md:grid-cols-2 gap-8 items-start">
-      <div>
-        <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase">Interactive</p>
-        <h2 class="fade-up font-disp font-bold text-[clamp(30px,5vw,46px)] leading-tight mt-3">Ask my portfolio<br>anything.</h2>
-        <p class="fade-up mut mt-4 text-[15.5px] max-w-[440px]">Tap a question. Answers come straight from my real record — no fluff, no invented numbers.</p>
-        <div class="fade-up flex flex-wrap gap-2 mt-6">
-          <button class="qchip" data-q="skills">What are your strongest skills?</button>
-          <button class="qchip" data-q="hire">Are you open to work?</button>
-          <button class="qchip" data-q="bolkhata">What is BolKhata?</button>
-          <button class="qchip" data-q="fyp">Tell me about your FYP</button>
-          <button class="qchip" data-q="masters">What are your master's plans?</button>
-          <button class="qchip" data-q="contact">How do I contact you?</button>
+  <!-- ================= JOURNEY ================= -->
+  <section id="journey">
+    <div class="wrap">
+      <p class="sec-label reveal">The journey so far</p>
+      <h2 class="sec-title reveal">Experience &amp; <em>learning.</em></h2>
+      <p class="sec-lead reveal">Real products. Real counters. Always building on what’s next.</p>
+      <div class="journey">
+        <div class="j-item reveal">
+          <p class="j-when">Experience · 2026 — Present</p>
+          <h3>Founder-Developer</h3>
+          <h4>Orbixedge · Karachi, Pakistan · Remote</h4>
+          <p>Building and shipping Orbixedge’s products — the CRM and khata systems above — for small businesses that run on credit and paper. Owner-led, worldwide clients, one rule: the shopkeeper’s habit is the specification. The CRM is live and in use as a client system; BolKhata grew out of the same work during ForgeHacks.</p>
+          <div class="j-tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span></div>
         </div>
-      </div>
-      <div class="fade-up glass rounded-[24px] p-5 md:p-6">
-        <div class="flex items-center gap-3 pb-4 border-b" style="border-color:var(--line)">
-          <span class="w-9 h-9 rounded-full grid place-items-center font-disp font-bold text-black text-[14px]" style="background:var(--acc)">DR</span>
-          <div><p class="font-semibold text-[15px] leading-tight">Devraj's portfolio</p><p class="mut text-[12px]">Answers from the real record</p></div>
+        <div class="j-item reveal">
+          <p class="j-when">Open source · Winter 2026</p>
+          <h3>Contributor, Winter of Code Social</h3>
+          <h4>Remote · Open source</h4>
+          <p>Accepted contributor working on assigned issues in real open-source projects — the same discipline as client work: read the codebase, fix the bug, ship the pull request.</p>
+          <div class="j-tags"><span>GitHub</span><span>Pull requests</span><span>Code review</span></div>
         </div>
-        <div id="chatBox" class="flex flex-col gap-2.5 py-5 min-h-[220px]">
-          <div class="chat-bubble chat-bot">Assalam-o-Alaikum! I am Devraj's portfolio. Ask me about his work, skills or availability — tap a question to start.</div>
+        <div class="j-item reveal">
+          <p class="j-when">Education · 2023 — 2027</p>
+          <h3>B.E. Software Engineering</h3>
+          <h4>Mehran University of Engineering &amp; Technology, SZAB Campus Khairpur</h4>
+          <p>Final-year student, web development track, CGPA 3.22, graduating May 2027. Final-year project (Group 10, Assistant Group Leader): a configurable synthetic ultra-low-field brain MRI dataset generator for medical-imaging research.</p>
+          <div class="j-tags"><span>Web development</span><span>Python</span><span>Medical imaging</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- LATEST -->
-  <section id="latest" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-20 md:pt-28">
-    <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase">Latest</p>
-    <h2 class="fade-up font-disp font-bold text-[clamp(30px,5vw,48px)] mt-3">Still being written.</h2>
-    <div id="ghRepos" class="fade-up grid md:grid-cols-2 gap-4 mt-9"><p class="mut">Loading the latest entries…</p></div>
-    <p class="fade-up mt-7 mut">Writing: <a class="acc hover:underline" href="https://devrajbuilds.hashnode.dev" target="_blank" rel="noopener">Hashnode</a> · <a class="acc hover:underline" href="https://dev.to/devrajraisal" target="_blank" rel="noopener">DEV</a> — latest: <a class="acc hover:underline" href="https://devrajbuilds.hashnode.dev/i-turned-my-resume-into-code-and-rebuilt-my-github-profile-around-it" target="_blank" rel="noopener">I Turned My Resume Into Code</a></p>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="max-w-[1240px] mx-auto px-5 md:px-10 pt-24 md:pt-32 pb-16">
-    <p class="fade-up font-mono text-[12px] tracking-[.3em] acc uppercase text-center">Contact</p>
-    <h2 class="fade-up font-disp font-bold text-[clamp(38px,8vw,84px)] leading-[1.02] text-center mt-4">Have a business<br>to run <span class="grad-text">better?</span></h2>
-    <p class="fade-up mut text-center max-w-[520px] mx-auto mt-6">Open to frontend and full-stack roles, internships, contract work and Orbixedge projects. Replies within a day.</p>
-    <div class="fade-up flex justify-center gap-3 mt-9 flex-wrap">
-      <a href="mailto:raisalengr2developer@gmail.com" class="magnetic text-black font-semibold px-7 py-3.5 rounded-full hover:brightness-110 transition" style="background:var(--acc)">Email me</a>
-      <button id="copyMail" type="button" class="magnetic border font-semibold px-7 py-3.5 rounded-full hover:border-[var(--acc)] hover:text-[var(--acc)] transition" style="border-color:var(--line)">Copy email</button>
-      <a href="https://www.linkedin.com/in/devraj-raisal-208b53288" target="_blank" rel="noopener" class="magnetic border font-semibold px-7 py-3.5 rounded-full hover:border-[var(--acc)] hover:text-[var(--acc)] transition" style="border-color:var(--line)">LinkedIn ↗</a>
+  <!-- ================= TOOLKIT ================= -->
+  <section id="toolkit">
+    <div class="wrap">
+      <p class="sec-label reveal">My everyday toolkit</p>
+      <h2 class="sec-title reveal">The stack behind <em>the experience.</em></h2>
+      <div class="toolkit">
+        <div class="tk reveal">
+          <h3>Build</h3>
+          <div class="chips"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Vite</span><span>Tailwind CSS</span><span>GSAP</span></div>
+        </div>
+        <div class="tk reveal">
+          <h3>Data &amp; deploy</h3>
+          <div class="chips"><span>PostgreSQL</span><span>Supabase</span><span>Vercel</span><span>GitHub Actions</span><span>Git / GitHub</span></div>
+        </div>
+        <div class="tk reveal">
+          <h3>Also in the bag</h3>
+          <div class="chips"><span>Python</span><span>Web Speech API</span><span>Medical imaging basics</span><span>Urdu / English UX</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <footer class="border-t" style="border-color:var(--line)">
-    <div class="max-w-[1240px] mx-auto px-5 md:px-10 py-8 flex flex-col md:flex-row gap-4 justify-between text-[13.5px] mut">
-      <span>© 2026 Devraj Raisal · Khairpur, Pakistan · From Umerkot to the world.</span>
-      <span class="flex gap-6">
-        <a class="hover:text-[var(--acc)]" href="https://github.com/devrajraisal" target="_blank" rel="noopener">GitHub</a>
-        <a class="hover:text-[var(--acc)]" href="https://www.linkedin.com/in/devraj-raisal-208b53288" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="hover:text-[var(--acc)]" href="https://devrajbuilds.hashnode.dev" target="_blank" rel="noopener">Hashnode</a>
-        <a class="hover:text-[var(--acc)]" href="https://x.com/DevrajRaisal" target="_blank" rel="noopener">X</a>
-      </span>
+  <!-- ================= SERVICES ================= -->
+  <section id="services">
+    <div class="wrap">
+      <p class="sec-label reveal">From a first idea to something real</p>
+      <h2 class="sec-title reveal">Built with <em>intention.</em></h2>
+      <div class="services">
+        <article class="service reveal">
+          <div class="ic" aria-hidden="true">🧾</div>
+          <h3>Shop software &amp; khata systems</h3>
+          <p>Digital khata, dues tracking and WhatsApp reminders for credit-based shops — set up around how your counter already works, in Urdu and English.</p>
+          <div class="sub-tags"><span>Udhaar ledger</span><span>WhatsApp reminders</span><span>Voice entry</span></div>
+        </article>
+        <article class="service reveal">
+          <div class="ic" aria-hidden="true">🖥️</div>
+          <h3>Web apps &amp; dashboards</h3>
+          <p>React and TypeScript applications with real data behind them — CRMs, dashboards and internal tools that stay fast on ordinary phones.</p>
+          <div class="sub-tags"><span>React / TypeScript</span><span>Supabase data</span><span>CI/CD</span></div>
+        </article>
+        <article class="service reveal">
+          <div class="ic" aria-hidden="true">🚀</div>
+          <h3>Landing pages that convert</h3>
+          <p>Phone-first pages with one clear job: turn a visitor into an enquiry. Editorial design, honest copy, and motion that earns its place.</p>
+          <div class="sub-tags"><span>Phone-first</span><span>Enquiry flows</span><span>GSAP motion</span></div>
+        </article>
+      </div>
     </div>
-  </footer>
+  </section>
 
+  <!-- ================= WRITING ================= -->
+  <section id="writing">
+    <div class="wrap">
+      <p class="sec-label reveal">Writing</p>
+      <h2 class="sec-title reveal">Notes from <em>the build.</em></h2>
+      <div class="writing">
+        <article class="article reveal">
+          <p class="src">Hashnode · devrajbuilds</p>
+          <h3>I Turned My Resume Into Code</h3>
+          <p>Why my resume lives in a Git repository, how CI builds the PDF, and what treating a CV like software taught me about shipping.</p>
+          <a class="read" href="https://devrajbuilds.hashnode.dev" target="_blank" rel="noopener">Read on Hashnode →</a>
+        </article>
+        <article class="article reveal">
+          <p class="src">DEV Community · devrajraisal</p>
+          <h3>I Turned My Resume Into Code</h3>
+          <p>The same story, shared with the DEV community — with the repository open for anyone who wants to fork the idea.</p>
+          <a class="read" href="https://dev.to/devrajraisal" target="_blank" rel="noopener">Read on DEV →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <p class="sec-label reveal">Something on your mind?</p>
+      <div class="contact-box reveal">
+        <p class="contact-hello">Hello, <em>new shops.</em></p>
+        <p class="sec-lead" style="margin-top:14px">Good things start with a conversation. Running a shop that still runs on paper? Building a team that needs a developer who ships? Either way, my inbox is open.</p>
+        <div class="contact-grid">
+          <div>
+            <div class="email-row">
+              <span class="email-pill" id="emailText">raisalengr2developer@gmail.com</span>
+              <button class="copy-btn" id="copyBtn" type="button">Copy email</button>
+            </div>
+            <div class="socials">
+              <a href="https://github.com/devrajraisal" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/devraj-raisal-208b53288" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="https://devrajbuilds.hashnode.dev" target="_blank" rel="noopener">Hashnode ↗</a>
+              <a href="https://dev.to/devrajraisal" target="_blank" rel="noopener">DEV ↗</a>
+            </div>
+            <p class="form-note" style="margin-top:18px">Khairpur, Sindh, Pakistan · PKT (UTC+5) · Open to remote work worldwide.</p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <label>Your name
+              <input type="text" id="cfName" placeholder="e.g. Ahmed Khan" autocomplete="name" required>
+            </label>
+            <label>Your email
+              <input type="email" id="cfEmail" placeholder="you@example.com" autocomplete="email" required>
+            </label>
+            <label>What are you thinking?
+              <textarea id="cfMsg" placeholder="A shop that needs a digital khata, a role on your team, a project idea…" required></textarea>
+            </label>
+            <button class="send-btn" type="submit">Prepare email →</button>
+            <p class="form-note">Opens your email app with everything filled in — nothing is sent until you press send there.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-</div>
 
-<!-- MOBILE BOTTOM NAV -->
-<nav class="bottomnav" aria-label="Mobile navigation">
-  <div class="in">
-    <a href="#top" data-scrollto="#top" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>Home</a>
-    <a href="#work" data-scrollto="#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Work</a>
-    <a href="#demo" data-scrollto="#demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3"/></svg>Demo</a>
-    <a href="#ask" data-scrollto="#ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Ask</a>
-    <a href="#contact" data-scrollto="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Contact</a>
+<footer>
+  <div class="wrap">
+    <p class="foot-tag">I build software for shops that still run on <em>paper.</em></p>
+    <div class="foot-meta">
+      <span>© 2026 Devraj Raisal</span>
+      <span>From Umerkot to the world</span>
+      <span>devrajraisal.dev</span>
+      <span>Built as one HTML file</span>
+    </div>
   </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="Quick navigation">
+  <a href="#home" data-nav="home" class="active"><span class="ic" aria-hidden="true">⌂</span>Home</a>
+  <a href="#work" data-nav="work"><span class="ic" aria-hidden="true">▦</span>Work</a>
+  <a href="#calculator" data-nav="calculator"><span class="ic" aria-hidden="true">%</span>Calculator</a>
+  <a href="#contact" data-nav="contact"><span class="ic" aria-hidden="true">✉</span>Contact</a>
 </nav>
 
-<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script>
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const isDesktop = window.innerWidth > 820;
-gsap.registerPlugin(ScrollTrigger);
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// theme
-const root=document.documentElement, themeBtn=document.getElementById('themeBtn');
-function setTheme(t){root.dataset.theme=t; themeBtn.textContent=t==='dark'?'☀️':'🌙'; localStorage.setItem('theme',t); toast(t==='dark'?'Ledger dark on':'Paper light on');}
-root.dataset.theme = localStorage.getItem('theme') || 'dark';
-themeBtn.textContent = root.dataset.theme==='dark' ? '☀️' : '🌙';
-themeBtn.onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark');
-
-// toast
-let toastT;
-function toast(msg){const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),2200);}
-
-// smooth scroll: Locomotive on desktop, native on mobile (reliable + fast)
-let scroller=null;
-if(isDesktop && !RM){
-  scroller=new LocomotiveScroll({el:document.querySelector('#scroll-container'),smooth:true,lerp:.09});
-  scroller.on('scroll',ScrollTrigger.update);
-  ScrollTrigger.scrollerProxy('#scroll-container',{
-    scrollTop(v){return arguments.length?scroller.scrollTo(v,0,0):scroller.scroll.instance.scroll.y;},
-    getBoundingClientRect(){return{top:0,left:0,width:innerWidth,height:innerHeight};},
-    pinType:'transform'
+  /* Theme */
+  var themeBtn = document.getElementById("themeBtn");
+  try{ var saved = localStorage.getItem("dr-theme"); if(saved) document.documentElement.setAttribute("data-theme", saved); }catch(e){}
+  themeBtn.addEventListener("click", function(){
+    var cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", cur);
+    try{ localStorage.setItem("dr-theme", cur); }catch(e){}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute("content", cur === "dark" ? "#0B1B33" : "#FAF7F1");
   });
-  ScrollTrigger.defaults({scroller:'#scroll-container'});
-  ScrollTrigger.addEventListener('refresh',()=>scroller.update());
-}
-function goTo(sel){
-  const el=document.querySelector(sel); if(!el) return;
-  if(scroller){ scroller.scrollTo(el,{offset:-64,duration:1100}); }
-  else { window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-64,behavior:RM?'auto':'smooth'}); }
-}
-document.querySelectorAll('[data-scrollto]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); goTo(a.dataset.scrollto);}));
 
-// progress bar
-const prog=document.getElementById('progress');
-function setProg(p){prog.style.width=(p*100)+'%';}
-if(scroller){ scroller.on('scroll',a=>setProg(a.scroll.y/a.limit.y||0)); }
-else { addEventListener('scroll',()=>{const h=document.documentElement; setProg(h.scrollTop/(h.scrollHeight-h.clientHeight||1));},{passive:true}); }
-
-// bottom nav active state
-const navLinks=document.querySelectorAll('.bottomnav a');
-['#top','#work','#demo','#ask','#contact'].forEach((sel,i)=>{
-  const el=document.querySelector(sel); if(!el) return;
-  ScrollTrigger.create({trigger:el,start:'top 55%',end:'bottom 55%',
-    onToggle:s=>{if(s.isActive){navLinks.forEach(l=>l.classList.remove('on')); navLinks[i]&&navLinks[i].classList.add('on');}}});
-});
-
-// hero + reveals
-if(!RM){ gsap.to('.line-inner',{y:0,duration:1.1,ease:'power4.out',stagger:.13,delay:.1}); }
-else { gsap.set('.line-inner',{y:0}); }
-gsap.utils.toArray('.fade-up').forEach(el=>{
-  gsap.to(el,{opacity:1,y:0,duration:RM?0:.95,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'}});
-});
-gsap.utils.toArray('.card').forEach((el,i)=>{
-  gsap.from(el,{opacity:0,y:44,duration:RM?0:.8,ease:'power3.out',delay:(i%2)*.08,scrollTrigger:{trigger:el,start:'top 92%'}});
-});
-
-// counters
-document.querySelectorAll('[data-count]').forEach(el=>{
-  const end=+el.dataset.count,obj={n:0};
-  gsap.to(obj,{n:end,duration:RM?0:1.5,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 94%'},onUpdate:()=>el.textContent=Math.round(obj.n)});
-});
-
-// card tilt (desktop) / press scale (mobile)
-document.querySelectorAll('.card').forEach(card=>{
-  if(matchMedia('(pointer:fine)').matches && !RM){
-    card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect();
-      gsap.to(card,{rotateX:((e.clientY-r.top)/r.height-.5)*-7,rotateY:((e.clientX-r.left)/r.width-.5)*7,y:-4,duration:.4,ease:'power2.out',transformPerspective:900});});
-    card.addEventListener('mouseleave',()=>gsap.to(card,{rotateX:0,rotateY:0,y:0,duration:.6,ease:'power3.out'}));
-  } else {
-    card.addEventListener('touchstart',()=>gsap.to(card,{scale:.985,duration:.15}),{passive:true});
-    card.addEventListener('touchend',()=>gsap.to(card,{scale:1,duration:.3}),{passive:true});
-  }
-});
-
-// magnetic + cursor (desktop)
-if(matchMedia('(pointer:fine)').matches && !RM){
-  document.querySelectorAll('.magnetic').forEach(el=>{
-    el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();
-      gsap.to(el,{x:(e.clientX-r.left-r.width/2)*.22,y:(e.clientY-r.top-r.height/2)*.3,duration:.4,ease:'power3.out'});});
-    el.addEventListener('mouseleave',()=>gsap.to(el,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'}));
-  });
-  const cur=document.getElementById('cursor');
-  addEventListener('mousemove',e=>gsap.to(cur,{x:e.clientX,y:e.clientY,duration:.3,ease:'power3.out'}));
-}
-
-// project filters
-document.querySelectorAll('.filter-btn').forEach(btn=>{
-  btn.onclick=()=>{
-    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('on'));
-    btn.classList.add('on');
-    const f=btn.dataset.filter;
-    document.querySelectorAll('#projGrid .card').forEach(card=>{
-      const show = f==='all' || card.dataset.cat===f;
-      if(show){ card.style.display=''; gsap.fromTo(card,{opacity:0,y:24,scale:.98},{opacity:1,y:0,scale:1,duration:.5,ease:'power3.out'}); }
-      else { card.style.display='none'; }
+  /* GSAP animations */
+  if(window.gsap && !reduced){
+    gsap.registerPlugin(ScrollTrigger);
+    var title = document.getElementById("heroTitle");
+    if(title){
+      var nodes = Array.prototype.slice.call(title.childNodes);
+      title.innerHTML = "";
+      nodes.forEach(function(n){
+        if(n.nodeType === 3){
+          n.textContent.split(/\s+/).filter(Boolean).forEach(function(w){
+            var s = document.createElement("span"); s.className = "w"; s.textContent = w;
+            title.appendChild(s); title.appendChild(document.createTextNode(" "));
+          });
+        } else { n.classList && n.classList.add("w"); title.appendChild(n); title.appendChild(document.createTextNode(" ")); }
+      });
+      gsap.from("#heroTitle .w", {y:56, opacity:0, rotate:1.5, duration:.9, stagger:.09, ease:"power3.out", delay:.1});
+    }
+    gsap.from(".reveal-hero", {y:26, opacity:0, duration:.8, stagger:.13, ease:"power3.out", delay:.5});
+    gsap.from(".stamp", {scale:2.4, opacity:0, rotate:24, duration:.5, ease:"power4.in", delay:1.15});
+    gsap.utils.toArray(".reveal").forEach(function(el){
+      gsap.from(el, {y:36, opacity:0, duration:.8, ease:"power3.out",
+        scrollTrigger:{trigger:el, start:"top 88%", once:true}});
     });
-    ScrollTrigger.refresh(); if(scroller) scroller.update();
-  };
-});
+  }
 
-// khata demo + voice
-const book=document.getElementById('kBook'), totalEl=document.getElementById('kTotal'), dues={};
-function renderTotal(){ totalEl.textContent='Rs '+Object.values(dues).reduce((a,b)=>a+b,0).toLocaleString('en-PK'); }
-function addEntry(name,amt,kind,raw,pop){
-  dues[name]=(dues[name]||0)+(kind==='due'?amt:-amt); if(dues[name]<0)dues[name]=0;
-  const d=document.createElement('div'); d.className='kentry flex justify-between gap-3 py-1.5 text-[15px]';
-  d.innerHTML=`<span>${name}<small class="block mut text-[12px]">${raw}</small></span><span class="font-mono font-bold ${pop?'stamp-pop':''}" style="color:${kind==='due'?'var(--amber)':'var(--green)'}">${kind==='due'?'+':'−'} Rs ${amt.toLocaleString('en-PK')}</span>`;
-  book.prepend(d); renderTotal();
-  if(pop) toast(kind==='due'?`Due recorded: ${name} Rs ${amt.toLocaleString('en-PK')}`:`Payment recorded: ${name} Rs ${amt.toLocaleString('en-PK')}`);
-}
-function parseKhata(text){
-  const m=text.match(/(\d[\d,]*)/); if(!m) return null;
-  const amt=parseInt(m[1].replace(/,/g,''),10);
-  const paid=/(wapas|paid|diye|diya|payment|clear|mil gaye|received)/i.test(text);
-  const words=text.replace(/[\d,]/g,'').split(/\s+/).filter(w=>w && !/^(udhaar|udhar|due|wapas|paid|diye|diya|ne|ko|ka|ki|rs|rupees|payment|clear|mil|gaye|received)$/i.test(w));
-  return {name:(words[0]||'Customer').replace(/^./,c=>c.toUpperCase()), amt, kind:paid?'paid':'due'};
-}
-function record(text){ const p=parseKhata(text); if(!p){toast('Try: "Ali 500 udhaar" — a name and an amount.'); return;} addEntry(p.name,p.amt,p.kind,text,true); }
-document.getElementById('kAdd').onclick=()=>{const i=document.getElementById('kInput'); if(i.value.trim()){record(i.value.trim()); i.value=''; i.focus();}};
-document.getElementById('kInput').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('kAdd').click();});
-document.querySelectorAll('[data-ex]').forEach(b=>b.onclick=()=>record(b.dataset.ex));
-addEntry('Ali',500,'due','Ali 500 udhaar',false);
-addEntry('Fatima',1200,'paid','Fatima ne 1200 wapas diye',false);
+  /* Bottom nav active state */
+  var navLinks = document.querySelectorAll(".bottom-nav a");
+  var sections = ["home","work","calculator","contact"].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  if("IntersectionObserver" in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting) navLinks.forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-nav") === en.target.id); });
+      });
+    }, {rootMargin:"-40% 0px -55% 0px"});
+    sections.forEach(function(s){ io.observe(s); });
+  }
 
-// voice input
-const micBtn=document.getElementById('kMic'), micHint=document.getElementById('micHint');
-const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-if(SR){
-  const rec=new SR(); rec.lang='en-PK'; rec.interimResults=false;
-  rec.onresult=e=>{const t=e.results[0][0].transcript; document.getElementById('kInput').value=t; record(t);};
-  rec.onend=()=>{micBtn.classList.remove('mic-on'); micBtn.style.background=''; micHint.classList.add('hidden');};
-  rec.onerror=()=>{micBtn.classList.remove('mic-on'); micHint.classList.add('hidden'); toast('Voice not heard — try typing instead.');};
-  micBtn.onclick=()=>{try{rec.start(); micBtn.classList.add('mic-on'); micBtn.style.background='rgba(255,92,108,.15)'; micHint.classList.remove('hidden');}catch(e){}};
-} else {
-  micBtn.onclick=()=>toast('Voice input needs Chrome. Typing works everywhere.');
-}
+  /* Calculator */
+  var fmt = function(n){ return "PKR " + Math.round(n).toLocaleString("en-PK"); };
+  var creditR = document.getElementById("creditRange"), creditN = document.getElementById("creditNum");
+  var lostR = document.getElementById("lostRange"), improveR = document.getElementById("improveRange"), hoursR = document.getElementById("hoursRange");
+  function paintRange(r){ r.style.setProperty("--fill", ((r.value - r.min) / (r.max - r.min) * 100) + "%"); }
+  function calc(){
+    var credit = Math.max(0, parseFloat(creditN.value) || 0);
+    var lost = parseFloat(lostR.value), improve = parseFloat(improveR.value), hours = parseFloat(hoursR.value);
+    var slipping = credit * lost / 100;
+    var recovered = slipping * improve / 100;
+    var after = slipping - recovered;
+    var hrsSaved = hours * 4.33 * 0.7;
+    document.getElementById("creditVal").textContent = fmt(credit);
+    document.getElementById("lostVal").textContent = lost + "%";
+    document.getElementById("improveVal").textContent = improve + "%";
+    document.getElementById("hoursVal").textContent = hours + " hrs";
+    document.getElementById("outRecovered").textContent = fmt(recovered);
+    document.getElementById("outLost").textContent = fmt(slipping);
+    document.getElementById("outLostAfter").textContent = fmt(after);
+    document.getElementById("outHours").textContent = hrsSaved.toFixed(1) + " hrs";
+    document.getElementById("outYear").textContent = fmt(recovered * 12);
+    [creditR, lostR, improveR, hoursR].forEach(paintRange);
+  }
+  creditR.addEventListener("input", function(){ creditN.value = creditR.value; calc(); });
+  creditN.addEventListener("input", function(){ var v = parseFloat(creditN.value) || 0; creditR.value = Math.min(2000000, Math.max(20000, v)); calc(); });
+  [lostR, improveR, hoursR].forEach(function(r){ r.addEventListener("input", calc); });
+  calc();
 
-// WhatsApp share
-document.getElementById('kShare').onclick=()=>{
-  const lines=Object.entries(dues).filter(([,v])=>v>0).map(([n,v])=>`${n}: Rs ${v.toLocaleString('en-PK')}`);
-  const msg=lines.length?`Dues summary (BolKhata demo):\n${lines.join('\n')}\nTotal: Rs ${Object.values(dues).reduce((a,b)=>a+b,0).toLocaleString('en-PK')}`:'No dues outstanding. All clear!';
-  window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');
-};
+  /* Khata demo */
+  var entries = [];
+  var listEl = document.getElementById("ledgerList"), totalEl = document.getElementById("ledgerTotal");
+  var emptyEl = document.getElementById("emptyMsg"), waEl = document.getElementById("waShare");
+  var inputEl = document.getElementById("khataInput");
+  function parseEntry(text){
+    var t = " " + text.trim().toLowerCase().replace(/,/g,"") + " ";
+    var m = t.match(/(\d+(?:\.\d+)?)/);
+    if(!m) return null;
+    var amount = parseFloat(m[1]);
+    if(!amount || amount <= 0) return null;
+    var paid = /\b(jama|paid|pay|received|wapas|ada)\b/.test(t);
+    var name = text.trim()
+      .replace(/[\d,]+(?:\.\d+)?/g, " ")
+      .replace(/\b(udhaar|udhar|jama|paid|pay|received|wapas|ada|rs|pkr|rupees?|ka|ke|ko|ne|liya|diya)\b/gi, " ")
+      .replace(/\s+/g, " ").trim();
+    if(!name) name = "Customer";
+    name = name.charAt(0).toUpperCase() + name.slice(1);
+    return {name:name, amount:amount, type: paid ? "paid" : "due"};
+  }
+  function render(){
+    listEl.innerHTML = "";
+    var total = 0;
+    entries.forEach(function(e){
+      total += e.type === "due" ? e.amount : -e.amount;
+      var li = document.createElement("li");
+      var who = document.createElement("span"); who.className = "who";
+      var b = document.createElement("b"); b.textContent = e.name;
+      var small = document.createElement("small"); small.textContent = e.type === "due" ? "Udhaar — credit given" : "Jama — payment received";
+      who.appendChild(b); who.appendChild(small);
+      var amt = document.createElement("span"); amt.className = "amt " + e.type;
+      amt.textContent = (e.type === "due" ? "+ " : "− ") + fmt(e.amount);
+      li.appendChild(who); li.appendChild(amt);
+      listEl.appendChild(li);
+      if(window.gsap && !reduced) gsap.from(li, {x:-18, opacity:0, duration:.35, ease:"power2.out"});
+    });
+    totalEl.textContent = fmt(Math.max(total, 0)) + (total < 0 ? " (advance " + fmt(-total) + ")" : "");
+    emptyEl.style.display = entries.length ? "none" : "block";
+    var lines = ["Assalam-o-Alaikum, aaj ka khata:"];
+    entries.forEach(function(e){ lines.push("• " + e.name + ": " + (e.type === "due" ? "udhaar " : "jama ") + fmt(e.amount)); });
+    lines.push("Total dues outstanding: " + fmt(Math.max(total, 0)));
+    lines.push("— sent from BolKhata demo, devrajraisal.dev");
+    waEl.href = "https://wa.me/?text=" + encodeURIComponent(lines.join("\n"));
+  }
+  function addEntry(text){
+    var e = parseEntry(text);
+    if(!e){ inputEl.value = ""; inputEl.placeholder = "Try: Ahmed 500 udhaar"; inputEl.focus(); return; }
+    entries.push(e); render();
+    inputEl.value = ""; inputEl.placeholder = "Ahmed 500 udhaar";
+  }
+  document.getElementById("khataForm").addEventListener("submit", function(ev){ ev.preventDefault(); addEntry(inputEl.value); });
+  document.querySelectorAll(".chip").forEach(function(c){ c.addEventListener("click", function(){ addEntry(c.getAttribute("data-ex")); }); });
+  document.getElementById("clearBtn").addEventListener("click", function(){ entries = []; render(); inputEl.focus(); });
+  render();
 
-// ask-my-portfolio
-const ANSWERS={
-  skills:"My strongest stack is React + TypeScript on the front, Node + Express + SQLite on the back, shipped with GitHub Actions CI. Proof: the Orbixedge CRM is live, and 5 of my repos carry green CI badges. Scroll to Work to open them.",
-  hire:"Yes — I am open to remote frontend/full-stack roles, internships and freelance projects. I graduate in May 2027 from MUET and I am based in Khairpur, Pakistan, working worldwide. Email: raisalengr2developer@gmail.com. Replies within a day.",
-  bolkhata:"BolKhata is a voice-first ledger for shops that sell on credit. Speak a sale in Roman Urdu or English, confirm once, and the order plus due reminder are recorded. I am building it solo at ForgeHacks (AI for Social Good). Try the parser in the Demo section above — mic button included.",
-  fyp:"My final-year project is a configurable synthetic ultra-low-field brain MRI dataset generator (Group 10, supervised by Engr. Naveed Ahmed Shaikh). Low-field MRI is cheaper and safer, but training data is scarce — our generator creates synthetic datasets so researchers can train models without scarce real scans. The write-up and repo are public.",
-  masters:"I am preparing applications for fully-funded master's programmes for 2027 — Erasmus Mundus routes like DEAI and IPCVai, plus KAIST, CSC China and Stipendium Hungaricum. My filter is strict: no IELTS/GRE routes, English-medium proof instead. My brain-MRI FYP maps directly to medical-imaging programmes.",
-  contact:"Fastest: email raisalengr2developer@gmail.com (replies within a day). Also on LinkedIn (devraj-raisal-208b53288) and GitHub (devrajraisal). Use the Copy email button in the Contact section."
-};
-const chatBox=document.getElementById('chatBox');
-function bubble(text,me){
-  const d=document.createElement('div'); d.className='chat-bubble '+(me?'chat-me':'chat-bot'); d.textContent=text;
-  chatBox.appendChild(d); chatBox.scrollTop=chatBox.scrollHeight;
-  if(scroller) setTimeout(()=>scroller.update(),60);
-}
-document.querySelectorAll('[data-q]').forEach(btn=>{
-  btn.onclick=()=>{
-    bubble(btn.textContent.trim(),true);
-    const typing=document.createElement('div'); typing.className='chat-bubble chat-bot'; typing.textContent='…'; chatBox.appendChild(typing);
-    setTimeout(()=>{typing.remove(); bubble(ANSWERS[btn.dataset.q],false);},650);
-  };
-});
+  /* Mic */
+  var micBtn = document.getElementById("micBtn"), micNote = document.getElementById("micNote");
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(SR){
+    var rec = new SR(); rec.lang = "en-PK"; rec.interimResults = false; rec.maxAlternatives = 1;
+    var listening = false;
+    rec.onresult = function(ev){ var said = ev.results[0][0].transcript; inputEl.value = said; addEntry(said); };
+    rec.onend = function(){ listening = false; micBtn.classList.remove("listening"); micBtn.innerHTML = "🎙 Speak"; };
+    rec.onerror = function(){ listening = false; micBtn.classList.remove("listening"); micBtn.innerHTML = "🎙 Speak"; micNote.textContent = "Mic did not catch that — typing always works. Try: “Ahmed 500 udhaar”."; };
+    micBtn.addEventListener("click", function(){
+      if(listening){ rec.stop(); return; }
+      try{ rec.start(); listening = true; micBtn.classList.add("listening"); micBtn.innerHTML = "● Listening… tap to stop"; }
+      catch(e){ micNote.textContent = "Voice is not available right now — typing always works."; }
+    });
+  } else {
+    micBtn.addEventListener("click", function(){ micNote.textContent = "This browser does not support voice entry — typing works everywhere. Try: “Ahmed 500 udhaar”."; inputEl.focus(); });
+  }
 
-// copy email
-document.getElementById('copyMail').onclick=async()=>{
-  await navigator.clipboard.writeText('raisalengr2developer@gmail.com'); toast('Email copied: raisalengr2developer@gmail.com');
-};
+  /* Copy email */
+  var copyBtn = document.getElementById("copyBtn");
+  copyBtn.addEventListener("click", function(){
+    var email = document.getElementById("emailText").textContent.trim();
+    function done(){ copyBtn.textContent = "Copied ✓"; setTimeout(function(){ copyBtn.textContent = "Copy email"; }, 2000); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(email).then(done, done); }
+    else{ var ta = document.createElement("textarea"); ta.value = email; document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); }catch(e){} document.body.removeChild(ta); done(); }
+  });
 
-// latest github
-fetch('https://api.github.com/users/devrajraisal/repos?sort=updated&per_page=8')
- .then(r=>r.json()).then(repos=>{
-   document.getElementById('ghRepos').innerHTML=repos.filter(r=>!r.fork).slice(0,4).map(r=>
-     `<div class="card glass rounded-2xl p-6"><h4 class="font-mono text-[15px]"><a class="hover:text-[var(--acc)]" href="${r.html_url}" target="_blank" rel="noopener">${r.name}</a> <span style="color:var(--amber)">★ ${r.stargazers_count}</span></h4><p class="mut text-[14px] mt-2">${r.description||'No description yet.'}</p></div>`).join('');
-   ScrollTrigger.refresh(); if(scroller) scroller.update();
- }).catch(()=>{document.getElementById('ghRepos').innerHTML='<p class="mut">See my work on <a class="acc" href="https://github.com/devrajraisal">GitHub</a>.</p>';});
-
-addEventListener('load',()=>{ScrollTrigger.refresh(); if(scroller) scroller.update();});
+  /* Contact form → mailto */
+  document.getElementById("contactForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = document.getElementById("cfName").value.trim();
+    var email = document.getElementById("cfEmail").value.trim();
+    var msg = document.getElementById("cfMsg").value.trim();
+    if(!name || !email || !msg){ alert("Please fill your name, email and message first."); return; }
+    window.location.href = "mailto:raisalengr2developer@gmail.com?subject=" + encodeURIComponent("Hello Devraj — from " + name) + "&body=" + encodeURIComponent(msg + "\n\n— " + name + " (" + email + ")");
+  });
+})();
 </script>
 </body>
 </html>
